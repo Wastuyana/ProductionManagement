@@ -2,7 +2,7 @@
 
 The production management module I worked on as part of a two-person team for my thesis was developed using Scrum over four sprints. The sales and raw material inventory modules were developed by a teammate and are not included here; the raw material data in this repository was populated with dummy seeders.
 
-![Dashboard](storage/app/public/screenshot/dashboard.png)
+![Dashboard](public/images/dashboard.png)
 
 ## Background
 
